@@ -74,15 +74,11 @@
           <label class="block text-sm font-medium mb-1">Campo / empresa *</label>
           <input id="empresa" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-agro-700 outline-none" placeholder="Establecimiento La Esperanza"/>
         </div>
-        <div>
-          <label class="block text-sm font-medium mb-1">CUIT *</label>
-          <input id="cuit" required inputmode="numeric" class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-agro-700 outline-none" placeholder="20-12345678-3"/>
-          <p class="text-[11px] text-slate-400 mt-1">Con tu CUIT vas a poder ingresar al sistema.</p>
-        </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
             <label class="block text-sm font-medium mb-1">Email *</label>
             <input id="email" type="email" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-agro-700 outline-none" placeholder="juan@correo.com"/>
+            <p class="text-[11px] text-slate-400 mt-1">Te mandamos acá el link para validar y activar tu cuenta.</p>
           </div>
           <div>
             <label class="block text-sm font-medium mb-1">Teléfono / WhatsApp</label>
@@ -96,6 +92,8 @@
             <option value="agricola">Agrícola</option>
             <option value="ganadera">Ganadera</option>
             <option value="mixta">Mixta</option>
+            <option value="tambo">Tambo</option>
+            <option value="fabrica">Fábrica</option>
           </select>
         </div>
         <div class="grid grid-cols-2 gap-3">
@@ -114,8 +112,14 @@
           </div>
         </div>
         <div>
+          <label class="block text-sm font-medium mb-1">CUIT <span class="text-slate-400 font-normal">(opcional)</span></label>
+          <input id="cuit" inputmode="numeric" class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-agro-700 outline-none" placeholder="20-12345678-3"/>
+          <p class="text-[11px] text-slate-400 mt-1">Lo podés completar ahora o después. Sirve para facturar y para entrar también con el CUIT (si no, entrás con tu email).</p>
+        </div>
+        <div>
           <label class="block text-sm font-medium mb-1">Contraseña *</label>
           <input id="password" type="password" required minlength="6" class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-agro-700 outline-none" placeholder="Mínimo 6 caracteres"/>
+          <p class="text-[11px] text-slate-400 mt-1">Es la clave para entrar a AgroCore (la elegís vos). No es la de tu email.</p>
         </div>
         <button id="btn" type="submit" class="w-full bg-agro-700 hover:bg-agro-800 text-white font-bold rounded-lg py-3 transition">Crear mi prueba gratis →</button>
         <p id="msg" class="text-sm mt-2"></p>
@@ -175,7 +179,7 @@
     const data = {
       nombre: document.getElementById('nombre').value.trim(),
       empresa: document.getElementById('empresa').value.trim(),
-      cuit: document.getElementById('cuit').value.trim(),
+      cuit: document.getElementById('cuit').value.trim() || null,
       email: document.getElementById('email').value.trim(),
       telefono: document.getElementById('telefono').value.trim() || null,
       actividad: document.getElementById('actividad').value || null,
