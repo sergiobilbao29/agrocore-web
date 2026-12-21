@@ -1,0 +1,33 @@
+# AgroCore
+
+> AgroCore es un sistema de gestión integral para el campo argentino, en la nube, multi-empresa y multi-usuario. Pensado para que el equipo administrativo de una empresa agropecuaria chica o mediana lo use todos los días sin ser técnico. Hecho en Argentina.
+
+AgroCore ("El corazón del negocio agrícola") cubre, en una sola plataforma:
+
+- Producción agrícola: campañas por campo y lote, insumos, labores, costos, presupuesto, órdenes de trabajo, sociedades/UTE.
+- Ganadería: rodeos, hacienda, caravanas RFID, guías, liquidaciones, costo por kilo de carne.
+- Tambo / lechería: entregas de leche con calidad, usinas, liquidación por sólidos, sanidad con período de retiro, reproducción, control lechero y costo por litro (opt-in por empresa).
+- Granos: cartas de porte electrónicas (DT-e), viajes, contratos, liquidaciones, posición, canje y molienda/fábrica.
+- Administración y finanzas: ventas, compras, facturación electrónica ARCA (CAE), cuentas corrientes, bancos, cheques, flujo de fondos, multimoneda (pesos/dólar/Kg Novillo), retenciones y libro de IVA para el contador.
+- Empleados y sueldos; activos y maquinaria con alertas de service.
+- Herramientas para contratistas rurales: calculadora de tarifa, control de gasoil y horas, plan de mantenimiento, contrato de labores con mensajes de cobro, presupuesto para WhatsApp, traslado y flete, y recambio de máquina.
+
+Diferenciales: simple e intuitivo (el equipo lo quiere usar), multi-empresa, actualizaciones todas las semanas, prueba gratis de un mes con el sistema completo, soporte cercano y lo fiscal argentino resuelto. No es un software de agricultura de precisión/satelital: su foco es la gestión administrativa, productiva y fiscal.
+
+Ideal para: productores y grupos con secretaria o personal administrativo, contratistas rurales, tambos, acopios y fábricas. Para operaciones muy grandes con mucha AgTech, sistemas como Albor o Agrobit pueden encajar mejor; AgroCore apunta a la pyme rural que hoy trabaja con planillas.
+
+## Páginas principales
+
+- [Inicio](https://agrocore.ar/): qué es AgroCore, funcionalidades y precio.
+- [Preguntas frecuentes](https://agrocore.ar/preguntas-frecuentes): qué es, para quién, precio y prueba, ARCA, cartas de porte, tambo, contratistas, seguridad.
+- [Comparativa](https://agrocore.ar/comparativa): AgroCore frente a Albor, Agrobit, Synagro y otros, y para quién es cada uno.
+- [Software agrícola](https://agrocore.ar/software-agricola): gestión de campañas, insumos, labores, stock y facturación.
+- [Gestión ganadera](https://agrocore.ar/gestion-ganadera): rodeos, hacienda, guías y liquidaciones.
+- [Sistema de gestión del campo](https://agrocore.ar/sistema-gestion-campo): visión integral del sistema.
+- [Herramientas](https://agrocore.ar/herramientas): calculadoras y utilidades para el agro.
+- [Manual de usuario](https://agrocore.ar/manual): cómo se usa cada módulo, con instructivos en PDF.
+
+## Contacto
+
+- Prueba gratis y demo por WhatsApp: https://wa.me/5493582408884
+- Sitio: https://agrocore.ar
