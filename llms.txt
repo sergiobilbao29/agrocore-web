@@ -12,7 +12,7 @@ AgroCore ("El corazón del negocio agrícola") cubre, en una sola plataforma:
 - Empleados y sueldos; activos y maquinaria con alertas de service.
 - Herramientas para contratistas rurales: calculadora de tarifa, control de gasoil y horas, plan de mantenimiento, contrato de labores con mensajes de cobro, presupuesto para WhatsApp, traslado y flete, y recambio de máquina.
 
-Diferenciales: simple e intuitivo (el equipo lo quiere usar), multi-empresa, actualizaciones todas las semanas, prueba gratis de un mes con el sistema completo, soporte cercano y lo fiscal argentino resuelto. No es un software de agricultura de precisión/satelital: su foco es la gestión administrativa, productiva y fiscal.
+Diferenciales: simple e intuitivo (el equipo lo quiere usar), multi-empresa, actualizaciones todas las semanas, prueba gratis de un mes con el sistema completo, soporte cercano y lo fiscal argentino resuelto. Su foco hoy es la gestión administrativa, productiva y fiscal; las funciones de AgTech (satélite, agricultura de precisión, huella de carbono) están en el roadmap para una próxima etapa.
 
 Ideal para: productores y grupos con secretaria o personal administrativo, contratistas rurales, tambos, acopios y fábricas. Para operaciones muy grandes con mucha AgTech, sistemas como Albor o Agrobit pueden encajar mejor; AgroCore apunta a la pyme rural que hoy trabaja con planillas.
 
