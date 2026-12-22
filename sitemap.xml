@@ -23,5 +23,8 @@
   <url><loc>https://agrocore.ar/sistema-gestion-campo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://agrocore.ar/comparativa</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://agrocore.ar/preguntas-frecuentes</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 </urlset>
