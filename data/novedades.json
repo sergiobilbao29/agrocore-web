@@ -1,0 +1,146 @@
+{
+  "categorias": {
+    "producto": "Producto",
+    "agricultura": "Agricultura",
+    "ganaderia": "Ganadería",
+    "haras": "Haras",
+    "finanzas": "Administración y finanzas",
+    "facturacion": "Facturación ARCA",
+    "fabrica": "Planta / Fábrica",
+    "cora": "Asistente Cora",
+    "integraciones": "Integraciones"
+  },
+  "estados": {
+    "nuevo": "Nuevo",
+    "mejora": "Mejora",
+    "correccion": "Corrección",
+    "en_desarrollo": "En desarrollo",
+    "proximamente": "Próximamente"
+  },
+  "novedades": [
+    {
+      "slug": "clientes-intermediarios",
+      "fecha": "2026-12-23",
+      "categoria": "finanzas",
+      "estado": "nuevo",
+      "destacado": true,
+      "titulo": "Clientes intermediarios: facturar a un tercero y cobrarle al intermediario",
+      "resumen": "Emití el comprobante fiscal a nombre de otra empresa mientras la cuenta corriente y la cobranza quedan en el intermediario, con el detalle de cuánto debe cada empresa facturada.",
+      "cuerpo": "<p>Hay operaciones donde el cliente es un <strong>intermediario</strong>, pero la factura va a nombre de otra empresa (el comprador real). Ahora AgroCore maneja ese caso sin complicaciones.</p><h3>Qué resuelve</h3><p>Al emitir la venta elegís <strong>a quién se le factura</strong> (la empresa real, con su CUIT y condición de IVA ante ARCA), mientras la <strong>cuenta corriente y el cobro</strong> quedan en el cliente intermediario. En su ficha ves el <strong>desglose por empresa facturada</strong>: cuánto debe cada una y la <strong>demora promedio de pago</strong>.</p><h3>Para quién</h3><p>Acopios, plantas y empresas que venden a través de intermediarios y necesitan la cobranza concentrada en un solo contacto sin perder el detalle fiscal.</p>"
+    },
+    {
+      "slug": "tesoreria-importar-y-ajustes",
+      "fecha": "2026-12-24",
+      "categoria": "finanzas",
+      "estado": "mejora",
+      "destacado": false,
+      "titulo": "Tesorería más potente: cheques, importación bancaria y ajuste de caja",
+      "resumen": "Cheques con filtro por endosante y total de los seleccionados, importación de resúmenes bancarios más precisa y ajuste de saldo de caja en un clic.",
+      "cuerpo": "<p>Varias mejoras para el día a día de la administración:</p><ul><li><strong>Cheques:</strong> filtro por endosante y total de los cheques seleccionados, con exportación.</li><li><strong>Cuentas a cobrar / a pagar:</strong> buscador por número de factura o de ticket.</li><li><strong>Importación de resúmenes bancarios:</strong> lee el signo correcto de cada movimiento usando la columna de saldo del banco.</li><li><strong>Ajuste de saldo de caja:</strong> ponés el saldo real y el sistema crea el movimiento de ajuste necesario.</li><li><strong>Facturas de servicios (luz, agua):</strong> lectura inteligente del total real de la factura.</li></ul>"
+    },
+    {
+      "slug": "ficha-cuenta-corriente",
+      "fecha": "2026-12-24",
+      "categoria": "finanzas",
+      "estado": "mejora",
+      "destacado": false,
+      "titulo": "La ficha del contacto, como una cuenta corriente completa",
+      "resumen": "Cada movimiento muestra el concepto, la fecha de vencimiento de pago, el detalle y el saldo corrido. Y el Flujo de Fondos suma los vencimientos de tarjetas.",
+      "cuerpo": "<p>La ficha del cliente o proveedor ahora se lee como una <strong>cuenta corriente de verdad</strong>: por cada movimiento ves la fecha, la <strong>fecha de vencimiento de pago</strong>, el <strong>concepto</strong> de la factura, el detalle y el <strong>saldo corrido</strong>.</p><p>Además, en el <strong>Flujo de Fondos</strong> ahora aparecen los <strong>vencimientos de las tarjetas de crédito</strong> y se muestra el <strong>nombre del proveedor</strong> en cada factura proyectada.</p>"
+    },
+    {
+      "slug": "planta-fabrica-tickets",
+      "fecha": "2026-12-22",
+      "categoria": "fabrica",
+      "estado": "mejora",
+      "destacado": true,
+      "titulo": "Planta / fábrica: tickets de ingreso, egreso y canje más completos",
+      "resumen": "Carga en una sola pantalla, edición de tickets, pesada bruto/tara, detalle de canje por ticket, filtros y un resumen de la cuenta estimado en pesos.",
+      "cuerpo": "<p>El módulo de planta suma mejoras pensadas junto a quienes la operan todos los días:</p><ul><li>Carga de <strong>ingreso, egreso y canje</strong> en una sola pantalla.</li><li><strong>Edición</strong> de tickets sin borrar y recargar.</li><li>Pesada <strong>bruto / tara</strong> con cálculo del neto.</li><li>Detalle del <strong>canje por ticket</strong> (lo que entregó, lo que le corresponde, lo que retiró y el saldo a favor).</li><li><strong>Filtros</strong> por fecha, tipo y condición, y un <strong>resumen de la cuenta estimado en pesos</strong> que valoriza también el saldo en kilos.</li></ul>"
+    },
+    {
+      "slug": "herramientas-contratistas",
+      "fecha": "2026-12-05",
+      "categoria": "agricultura",
+      "estado": "nuevo",
+      "destacado": false,
+      "titulo": "Herramientas para contratistas rurales",
+      "resumen": "Calculadora de tarifas, control de gasoil y horas por máquina, plan de mantenimiento, presupuestos y cálculo de traslado, flete y recambio de maquinaria.",
+      "cuerpo": "<p>Un set de herramientas pensado para el contratista, integrado con el catálogo de labores y la facturación:</p><ul><li><strong>Calculadora de tarifas</strong> de labores.</li><li><strong>Gasoil y horas</strong> por máquina.</li><li><strong>Plan de mantenimiento</strong> de maquinaria con alertas.</li><li><strong>Presupuestos</strong> rápidos.</li><li>Cálculo de <strong>traslado y flete</strong> y de <strong>recambio de maquinaria</strong>.</li></ul>"
+    },
+    {
+      "slug": "modulo-tambo",
+      "fecha": "2026-11-28",
+      "categoria": "ganaderia",
+      "estado": "nuevo",
+      "destacado": true,
+      "titulo": "Módulo Tambo (lechería) completo",
+      "resumen": "Rodeo, sanidad, reproducción, control lechero y alimentación, con importación asistida por IA y la liquidación a usina.",
+      "cuerpo": "<p>Para los tambos, un módulo integral: <strong>rodeo</strong>, <strong>sanidad</strong>, <strong>reproducción</strong>, <strong>control lechero</strong> y <strong>alimentación</strong>, con <strong>importación asistida por IA</strong> de tus planillas y la <strong>liquidación a usina</strong>. Se suma al módulo de <strong>Hacienda</strong> para ganadería de carne.</p>"
+    },
+    {
+      "slug": "asistente-cora",
+      "fecha": "2026-10-01",
+      "categoria": "cora",
+      "estado": "nuevo",
+      "destacado": false,
+      "titulo": "Cora, tu asistente virtual dentro de AgroCore",
+      "resumen": "Consultá información y movete más rápido por el sistema usando lenguaje natural, por texto o por voz.",
+      "cuerpo": "<p><strong>Cora</strong> es el asistente con IA integrado a AgroCore: le preguntás en lenguaje natural para encontrar pantallas, entender funciones y resolver dudas sin tener que buscar en el menú. Funciona por <strong>texto y por voz</strong>.</p>"
+    },
+    {
+      "slug": "facturacion-arca",
+      "fecha": "2026-08-01",
+      "categoria": "facturacion",
+      "estado": "mejora",
+      "destacado": false,
+      "titulo": "Facturación electrónica ARCA y Libro IVA",
+      "resumen": "Emisión de comprobantes con CAE real por el web service oficial, Libro IVA Ventas y Compras e importación de comprobantes desde ARCA.",
+      "cuerpo": "<p>AgroCore emite <strong>comprobantes electrónicos con CAE real</strong> por el web service oficial (Factura A/B/C, Notas de Crédito y Débito), arma el <strong>Libro IVA</strong> de Ventas y Compras e <strong>importa comprobantes desde ARCA</strong> para conciliar.</p>"
+    },
+    {
+      "slug": "multiempresa-multimoneda",
+      "fecha": "2026-07-01",
+      "categoria": "producto",
+      "estado": "nuevo",
+      "destacado": false,
+      "titulo": "Multiempresa, multimoneda y resumen consolidado",
+      "resumen": "Manejá varias empresas con permisos por rol, trabajá en pesos y dólares con cotizaciones vivas y mirá el consolidado del grupo.",
+      "cuerpo": "<p>AgroCore es <strong>multiempresa y multiusuario</strong> con <strong>permisos por rol</strong>. Trabajás en <strong>pesos y dólares</strong> con <strong>cotizaciones vivas</strong> (dólar y granos) y tenés un <strong>resumen consolidado</strong> de todas las empresas del grupo.</p>"
+    },
+
+    {
+      "slug": "agtech-satelite",
+      "fecha": null,
+      "categoria": "producto",
+      "estado": "en_desarrollo",
+      "roadmap": true,
+      "destacado": false,
+      "titulo": "AgTech: imágenes satelitales y agricultura de precisión",
+      "resumen": "Imágenes satelitales de los lotes, agricultura de precisión y seguimiento de huella de carbono, integrados a la gestión que ya llevás.",
+      "cuerpo": ""
+    },
+    {
+      "slug": "experiencia-movil",
+      "fecha": null,
+      "categoria": "producto",
+      "estado": "proximamente",
+      "roadmap": true,
+      "destacado": false,
+      "titulo": "Más comodidad desde el celular",
+      "resumen": "Cargar en el campo tickets, gastos de caja, fotos de comprobantes y consultas rápidas, con una experiencia móvil mejorada.",
+      "cuerpo": ""
+    },
+    {
+      "slug": "integraciones-reportes",
+      "fecha": null,
+      "categoria": "integraciones",
+      "estado": "proximamente",
+      "roadmap": true,
+      "destacado": false,
+      "titulo": "Más integraciones y reportes",
+      "resumen": "Nuevas conexiones con bancos y organismos, y más reportes de gestión listos para el contador y para tomar decisiones.",
+      "cuerpo": ""
+    }
+  ]
+}
